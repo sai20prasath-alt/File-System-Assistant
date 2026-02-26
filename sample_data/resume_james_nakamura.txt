@@ -1,0 +1,92 @@
+================================================================================
+                         RESUME - JAMES NAKAMURA
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       James Nakamura
+Email:      james.nakamura@email.com
+Phone:      (555) 456-7890
+Location:   Denver, CO
+LinkedIn:   linkedin.com/in/jamesnakamura
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+DevOps Engineer with 6 years of experience building and maintaining cloud
+infrastructure, CI/CD pipelines, and container orchestration platforms.
+Expert in AWS, Terraform, and Kubernetes. Committed to infrastructure as
+code, automation, and reliability engineering practices.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      Python, Bash, Go, HCL (Terraform), YAML
+Cloud:          AWS (EC2, ECS, EKS, Lambda, CloudFormation, IAM, VPC)
+                Azure (AKS, Azure DevOps, ARM Templates)
+IaC:            Terraform, Pulumi, CloudFormation, Ansible
+Containers:     Docker, Kubernetes, Helm, Istio, Envoy
+CI/CD:          GitHub Actions, GitLab CI, Jenkins, ArgoCD, Flux
+Monitoring:     Prometheus, Grafana, Datadog, PagerDuty, ELK Stack
+Networking:     DNS, Load Balancers, VPN, CDN (CloudFront), WAF
+Security:       HashiCorp Vault, AWS KMS, SOPS, OPA/Gatekeeper
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Senior DevOps Engineer | CloudForge Systems, Denver, CO
+March 2022 - Present
+- Designed and implemented a multi-region Kubernetes platform on AWS EKS
+  serving 200+ microservices with 99.99% uptime SLA.
+- Built company-wide CI/CD platform using GitHub Actions and ArgoCD,
+  enabling 500+ deployments per day across 30 engineering teams.
+- Reduced AWS infrastructure costs by 35% ($1.2M/year) through right-sizing,
+  Reserved Instances, and Spot Instance automation.
+- Led incident response for P1/P2 incidents and established post-mortem culture.
+
+DevOps Engineer | DataPlex Technologies, Seattle, WA
+August 2019 - February 2022
+- Migrated 50+ services from EC2 instances to containerized Kubernetes
+  deployments, improving resource utilization by 45%.
+- Implemented infrastructure as code using Terraform, managing 200+ AWS
+  resources across 4 environments (dev, staging, prod, DR).
+- Built centralized logging and monitoring with ELK Stack and Prometheus,
+  reducing mean time to detection (MTTD) by 60%.
+- Automated security scanning in CI/CD pipeline using Snyk and Trivy.
+
+Systems Administrator | NetCore Solutions, Portland, OR
+June 2018 - July 2019
+- Managed Linux server fleet (100+ servers) using Ansible for configuration.
+- Implemented automated backup and disaster recovery procedures.
+- Migrated on-premise applications to AWS cloud infrastructure.
+- Maintained 99.9% uptime for production web services.
+
+================================================================================
+
+EDUCATION
+----------
+Bachelor of Science in Information Technology
+Oregon State University, Corvallis, OR
+Graduated: May 2018 | GPA: 3.6/4.0
+
+================================================================================
+
+CERTIFICATIONS
+---------------
+- AWS Solutions Architect - Professional (2023)
+- Certified Kubernetes Administrator (CKA) (2022)
+- HashiCorp Certified: Terraform Associate (2021)
+- AWS Certified DevOps Engineer - Professional (2020)
+
+================================================================================
+
+OPEN SOURCE CONTRIBUTIONS
+--------------------------
+- Contributor to Terraform AWS Provider (10+ merged PRs)
+- Maintainer of helm-dashboard, a Kubernetes Helm chart management UI
+
+================================================================================

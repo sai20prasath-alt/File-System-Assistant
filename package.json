@@ -1,0 +1,31 @@
+{
+  "name": "file-system-assistant",
+  "version": "1.0.0",
+  "description": "LLM-powered file system assistant for resume management and analysis",
+  "main": "index.js",
+  "scripts": {
+    "test": "pytest -v",
+    "test:coverage": "pytest --cov=src --cov-report=html",
+    "lint": "python -m flake8 src/ tests/",
+    "format": "python -m black src/ tests/",
+    "start": "python -m src.llm_file_assistant",
+    "generate-pdfs": "python generate_pdf_resumes.py"
+  },
+  "keywords": [
+    "llm",
+    "file-system",
+    "resume-parser",
+    "openai",
+    "anthropic",
+    "function-calling",
+    "tool-use"
+  ],
+  "author": "File System Assistant Team",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
+}

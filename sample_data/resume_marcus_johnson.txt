@@ -1,0 +1,85 @@
+================================================================================
+                          RESUME - MARCUS JOHNSON
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       Marcus Johnson
+Email:      marcus.j@email.com
+Phone:      (555) 234-5678
+Location:   Austin, TX
+Portfolio:  marcusjohnson.dev
+GitHub:     github.com/marcusjdev
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+Creative Frontend Developer with 4 years of experience building responsive,
+accessible web applications. Strong expertise in React, TypeScript, and modern
+CSS. Passionate about user experience, design systems, and web performance.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      JavaScript, TypeScript, HTML5, CSS3, Python (basic)
+Frameworks:     React, Next.js, Vue.js, Svelte
+Styling:        Tailwind CSS, Styled Components, SASS/SCSS, CSS Modules
+State Mgmt:     Redux, Zustand, React Query, Apollo Client
+Testing:        Jest, React Testing Library, Cypress, Playwright
+Build Tools:    Webpack, Vite, Rollup, Turbopack
+Design Tools:   Figma, Storybook, Chromatic
+Other:          GraphQL, REST APIs, WebSockets, PWA, Web Accessibility (WCAG)
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Frontend Developer | PixelCraft Studios, Austin, TX
+January 2023 - Present
+- Lead frontend development of a design collaboration platform used by
+  5,000+ designers, built with React, TypeScript, and Next.js.
+- Implemented a comprehensive design system with 40+ reusable components
+  using Storybook and Chromatic for visual regression testing.
+- Improved Lighthouse performance score from 62 to 95 through code splitting,
+  image optimization, and lazy loading strategies.
+- Championed web accessibility standards, achieving WCAG 2.1 AA compliance.
+
+Junior Frontend Developer | WebVentures Inc., Dallas, TX
+March 2021 - December 2022
+- Developed interactive dashboards and data visualization components using
+  React and D3.js for an analytics platform.
+- Built responsive email templates and landing pages for marketing campaigns.
+- Integrated REST and GraphQL APIs with frontend state management.
+- Participated in design sprints and collaborated closely with UX designers.
+
+Freelance Web Developer
+June 2020 - February 2021
+- Built websites and web applications for 8 small business clients.
+- Delivered responsive designs using React and Vue.js frameworks.
+- Managed client relationships and project timelines independently.
+
+================================================================================
+
+EDUCATION
+----------
+Bachelor of Arts in Digital Media
+University of Texas at Austin
+Graduated: May 2020 | GPA: 3.5/4.0
+
+Online Certifications:
+- Meta Front-End Developer Professional Certificate (Coursera, 2022)
+- Advanced React Patterns (Frontend Masters, 2023)
+
+================================================================================
+
+PROJECTS
+---------
+- TaskFlow: Open-source Kanban board built with React and drag-and-drop
+  (200+ GitHub stars)
+- WeatherPulse: Progressive Web App for weather tracking using Next.js
+  and OpenWeatherMap API
+
+================================================================================

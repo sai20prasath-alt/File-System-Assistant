@@ -1,0 +1,91 @@
+================================================================================
+                         RESUME - EMILY RODRIGUEZ
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       Emily Rodriguez
+Email:      emily.rodriguez@email.com
+Phone:      (555) 567-8901
+Location:   Miami, FL
+LinkedIn:   linkedin.com/in/emilyrodriguez-dev
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+Junior Full-Stack Developer with 1.5 years of professional experience and
+a strong foundation in JavaScript, React, and Node.js. Eager learner with
+a bootcamp background and growing expertise in building web applications.
+Passionate about writing clean, maintainable code and contributing to team
+success.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      JavaScript, TypeScript, HTML5, CSS3, Python (beginner)
+Frontend:       React, Redux, Bootstrap, Material UI
+Backend:        Node.js, Express.js, REST APIs
+Databases:      MySQL, MongoDB, Firebase Firestore
+Tools:          Git, GitHub, VS Code, Postman, Jira, Figma
+Cloud:          Heroku, Netlify, Firebase, AWS S3 (basic)
+Testing:        Jest, Mocha, Chai
+Methodologies:  Agile/Scrum, Pair Programming
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Junior Full-Stack Developer | BrightWeb Solutions, Miami, FL
+March 2024 - Present
+- Develop and maintain features for a client-facing project management
+  application using React, Node.js, and MongoDB.
+- Implemented user authentication and authorization using JWT tokens and
+  bcrypt password hashing.
+- Built responsive UI components following design mockups from Figma,
+  ensuring cross-browser compatibility.
+- Write unit tests with Jest, maintaining 80%+ code coverage on new features.
+- Participate in daily standups, sprint planning, and code reviews.
+
+Web Development Intern | StartupHub, Fort Lauderdale, FL
+September 2023 - February 2024
+- Assisted in building landing pages and marketing websites using React
+  and Bootstrap.
+- Fixed bugs and implemented minor features in existing Node.js backend.
+- Created API documentation using Swagger/OpenAPI specification.
+- Learned and applied Agile development practices in a fast-paced startup.
+
+================================================================================
+
+EDUCATION
+----------
+Full-Stack Web Development Certificate
+Codecamp Academy, Miami, FL
+Completed: August 2023 (12-week intensive program)
+
+Bachelor of Science in Business Administration
+Florida International University, Miami, FL
+Graduated: May 2022 | GPA: 3.3/4.0
+
+================================================================================
+
+PROJECTS
+---------
+- RecipeShare: A full-stack recipe sharing platform (React + Express + MongoDB)
+  with user authentication, image upload, and recipe search functionality.
+- BudgetTracker: Personal finance tracking app with data visualization
+  using Chart.js and Firebase backend.
+- PortfolioSite: Responsive personal portfolio website built with React
+  and deployed on Netlify.
+
+================================================================================
+
+INTERESTS
+----------
+- Contributing to beginner-friendly open-source projects
+- Attending local JavaScript meetups and hackathons
+- Learning cloud computing and DevOps fundamentals
+
+================================================================================

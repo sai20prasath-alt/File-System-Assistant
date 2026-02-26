@@ -1,0 +1,88 @@
+================================================================================
+                          RESUME - PRIYA SHARMA
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       Priya Sharma
+Email:      priya.sharma@email.com
+Phone:      (555) 345-6789
+Location:   New York, NY
+LinkedIn:   linkedin.com/in/priyasharma-ds
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+Data Scientist with 5 years of experience in machine learning, statistical
+modeling, and data-driven decision making. Skilled in Python, R, and modern
+ML frameworks. Experience deploying production ML models and building data
+pipelines. Strong communicator who bridges technical and business teams.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      Python, R, SQL, Scala (basic)
+ML/DL:          scikit-learn, TensorFlow, PyTorch, XGBoost, LightGBM
+Data Tools:     Pandas, NumPy, PySpark, Dask, Apache Beam
+Visualization:  Matplotlib, Seaborn, Plotly, Tableau, Power BI
+NLP:            spaCy, NLTK, Hugging Face Transformers, LangChain
+MLOps:          MLflow, Kubeflow, Airflow, DVC, Weights & Biases
+Cloud:          AWS (SageMaker, Glue, Athena), Azure ML Studio
+Databases:      PostgreSQL, Snowflake, BigQuery, DynamoDB
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Senior Data Scientist | InsightAI Labs, New York, NY
+April 2022 - Present
+- Developed a customer churn prediction model using XGBoost that identified
+  at-risk customers with 92% accuracy, saving $2.3M annually in retention.
+- Built an NLP pipeline for sentiment analysis of customer feedback using
+  BERT fine-tuning, processing 100K+ reviews per month.
+- Led the MLOps initiative to standardize model deployment using MLflow
+  and Kubeflow, reducing model-to-production time from weeks to days.
+- Mentored 2 junior data scientists and led weekly knowledge-sharing sessions.
+
+Data Scientist | QuantMetrics Corp., Boston, MA
+July 2020 - March 2022
+- Built time-series forecasting models for demand prediction using Prophet
+  and LSTM networks, improving forecast accuracy by 25%.
+- Designed and implemented A/B testing framework for product experiments,
+  enabling data-driven feature rollout decisions.
+- Created automated reporting dashboards in Tableau for executive leadership.
+- Collaborated with engineering teams to deploy ML models via REST APIs.
+
+Data Analyst | MarketPulse Analytics, Chicago, IL
+September 2019 - June 2020
+- Performed exploratory data analysis on marketing campaign data using
+  Python and SQL, identifying optimization opportunities.
+- Built predictive models for lead scoring using logistic regression and
+  random forests, increasing conversion rates by 15%.
+- Automated weekly reporting workflows, saving 10+ hours per week.
+
+================================================================================
+
+EDUCATION
+----------
+Master of Science in Data Science
+Columbia University, New York, NY
+Graduated: May 2019 | GPA: 3.9/4.0
+
+Bachelor of Technology in Computer Science
+Indian Institute of Technology (IIT) Delhi
+Graduated: June 2017 | GPA: 8.5/10.0
+
+================================================================================
+
+PUBLICATIONS
+-------------
+- "Efficient Fine-Tuning of Large Language Models for Domain-Specific Tasks"
+  - NeurIPS Workshop, 2023
+- "A Comparative Study of Time-Series Forecasting Methods for Retail Demand"
+  - AAAI Conference on AI, 2022
+
+================================================================================

@@ -1,0 +1,97 @@
+================================================================================
+                          RESUME - SOFIA PETROV
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       Sofia Petrov
+Email:      sofia.petrov@email.com
+Phone:      (555) 789-0123
+Location:   Seattle, WA
+LinkedIn:   linkedin.com/in/sofiapetrov
+GitHub:     github.com/spetrov
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+Machine Learning Engineer with 7 years combined experience in software
+engineering and applied ML. Expert in building production-grade ML systems,
+computer vision pipelines, and recommendation engines. Strong background
+in Python, deep learning frameworks, and MLOps practices.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      Python, C++, Java, Rust (learning)
+ML/DL:          PyTorch, TensorFlow, JAX, ONNX, scikit-learn
+Computer Vision: OpenCV, torchvision, Detectron2, YOLO
+NLP:            Hugging Face Transformers, LangChain, OpenAI API
+MLOps:          MLflow, Kubeflow, BentoML, TorchServe, Triton
+Data:           Pandas, NumPy, PySpark, Polars, DuckDB
+Cloud:          AWS (SageMaker, EC2, S3), GCP (Vertex AI, GCS)
+Infrastructure: Docker, Kubernetes, Terraform, GitHub Actions
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Senior ML Engineer | VisionAI Corp., Seattle, WA
+May 2022 - Present
+- Designed and deployed a real-time object detection system using YOLOv8
+  and TensorRT, achieving 30ms inference latency on edge devices.
+- Built a recommendation engine using collaborative filtering and deep
+  learning embeddings, increasing user engagement by 22%.
+- Established ML model monitoring pipeline using Prometheus and custom
+  drift detection, reducing model degradation incidents by 70%.
+- Led migration from TensorFlow to PyTorch across 15+ production models.
+- Mentored 4 junior ML engineers and conducted technical interviews.
+
+ML Engineer | DataWorks Analytics, San Jose, CA
+August 2019 - April 2022
+- Developed image classification models for medical imaging with 96%
+  accuracy using transfer learning (ResNet, EfficientNet).
+- Built end-to-end ML pipeline from data ingestion to model serving
+  using Kubeflow and AWS SageMaker.
+- Implemented A/B testing framework for ML model evaluation in production.
+- Optimized model inference performance using ONNX and TensorRT,
+  achieving 5x speedup over baseline.
+
+Software Engineer | TechBridge Solutions, Boston, MA
+June 2017 - July 2019
+- Developed backend services for a healthcare data platform using Python
+  and Django, processing 2M+ patient records.
+- Built data ETL pipelines using Apache Spark and Airflow.
+- Contributed to the team's transition from traditional software to
+  ML-powered features.
+
+================================================================================
+
+EDUCATION
+----------
+Master of Science in Computer Science (AI Specialization)
+Stanford University, Stanford, CA
+Graduated: June 2017 | GPA: 3.8/4.0
+
+Bachelor of Science in Mathematics and Computer Science
+University of Michigan, Ann Arbor, MI
+Graduated: May 2015 | GPA: 3.7/4.0
+
+================================================================================
+
+PUBLICATIONS
+-------------
+- "Efficient Real-Time Object Detection on Edge Devices" - CVPR 2023
+- "Scalable Recommendation Systems with Deep Embeddings" - RecSys 2022
+- "Transfer Learning for Medical Image Analysis" - MICCAI Workshop 2021
+
+================================================================================
+
+PATENTS
+--------
+- US Patent Pending: "System for Adaptive Model Serving Based on
+  Input Complexity" (Filed 2023)
+
+================================================================================

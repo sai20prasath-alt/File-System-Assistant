@@ -1,0 +1,86 @@
+================================================================================
+                              RESUME - ALICE CHEN
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       Alice Chen
+Email:      alice.chen@email.com
+Phone:      (555) 123-4567
+Location:   San Francisco, CA
+LinkedIn:   linkedin.com/in/alicechen
+GitHub:     github.com/alicechen
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+Senior Backend Engineer with 8+ years of experience designing and building
+scalable distributed systems. Deep expertise in Python, Go, and cloud-native
+architectures. Passionate about clean code, performance optimization, and
+mentoring junior developers.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      Python, Go, Java, SQL, Bash
+Frameworks:     Django, Flask, FastAPI, gRPC
+Databases:      PostgreSQL, Redis, MongoDB, Elasticsearch
+Cloud:          AWS (EC2, S3, Lambda, EKS, RDS), GCP (GKE, BigQuery)
+DevOps:         Docker, Kubernetes, Terraform, CI/CD (GitHub Actions, Jenkins)
+Tools:          Git, Prometheus, Grafana, Datadog, Kafka, RabbitMQ
+Methodologies:  Agile/Scrum, TDD, Domain-Driven Design
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Senior Software Engineer | TechScale Inc., San Francisco, CA
+June 2021 - Present
+- Architected a microservices migration from monolithic Django application,
+  reducing deployment time by 75% and improving system reliability to 99.95%.
+- Designed and implemented a real-time event processing pipeline using Kafka
+  and Python, handling 50,000+ events per second.
+- Led a team of 5 engineers in building a new payment processing service
+  using Go, reducing transaction latency by 40%.
+- Established code review standards and mentored 3 junior developers.
+
+Software Engineer | DataStream Corp., Seattle, WA
+March 2018 - May 2021
+- Built RESTful APIs serving 10M+ daily requests using Flask and PostgreSQL.
+- Implemented caching layer with Redis, improving API response times by 60%.
+- Developed automated data pipeline orchestration with Apache Airflow.
+- Contributed to open-source Python libraries for data validation.
+
+Junior Software Engineer | WebApps LLC, Portland, OR
+August 2016 - February 2018
+- Developed backend features for a SaaS platform using Django and Celery.
+- Wrote unit and integration tests achieving 90%+ code coverage.
+- Participated in on-call rotation and resolved production incidents.
+
+================================================================================
+
+EDUCATION
+----------
+Bachelor of Science in Computer Science
+University of Washington, Seattle, WA
+Graduated: June 2016 | GPA: 3.7/4.0
+
+================================================================================
+
+CERTIFICATIONS
+---------------
+- AWS Solutions Architect - Professional (2023)
+- Certified Kubernetes Administrator (CKA) (2022)
+- Google Cloud Professional Cloud Architect (2021)
+
+================================================================================
+
+PUBLICATIONS & TALKS
+---------------------
+- "Scaling Python Microservices at TechScale" - PyCon US 2023
+- "Event-Driven Architecture in Practice" - Tech Blog, 2022
+
+================================================================================

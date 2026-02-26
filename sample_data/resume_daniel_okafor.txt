@@ -1,0 +1,87 @@
+================================================================================
+                         RESUME - DANIEL OKAFOR
+================================================================================
+
+CONTACT INFORMATION
+-------------------
+Name:       Daniel Okafor
+Email:      daniel.okafor@email.com
+Phone:      (555) 678-9012
+Location:   Chicago, IL
+LinkedIn:   linkedin.com/in/danielokafor
+GitHub:     github.com/dokafor
+
+================================================================================
+
+PROFESSIONAL SUMMARY
+---------------------
+Mid-level Backend Developer with 3 years of experience in Java and Spring Boot
+ecosystems. Skilled in building RESTful APIs, microservices, and enterprise
+applications. Strong fundamentals in object-oriented design, databases, and
+software testing. Experience with Python scripting and automation tasks.
+
+================================================================================
+
+TECHNICAL SKILLS
+-----------------
+Languages:      Java, Python, SQL, Kotlin (learning)
+Frameworks:     Spring Boot, Spring MVC, Spring Security, Hibernate/JPA
+Databases:      MySQL, PostgreSQL, Oracle DB, Redis
+Messaging:      Apache Kafka, RabbitMQ
+Build Tools:    Maven, Gradle
+Testing:        JUnit 5, Mockito, TestContainers, REST Assured
+DevOps:         Docker, Jenkins, GitLab CI, SonarQube
+Cloud:          AWS (EC2, RDS, SQS, S3), basic Azure experience
+Tools:          IntelliJ IDEA, Git, Swagger/OpenAPI, Confluence, Jira
+
+================================================================================
+
+PROFESSIONAL EXPERIENCE
+------------------------
+
+Backend Developer | FinTech Dynamics, Chicago, IL
+November 2022 - Present
+- Design and implement RESTful microservices using Spring Boot and Java 17,
+  serving a digital banking platform with 500K+ active users.
+- Built a transaction processing service handling 10K+ transactions per minute
+  with ACID compliance and idempotency guarantees.
+- Implemented event-driven communication between services using Kafka,
+  improving system decoupling and resilience.
+- Reduced API response latency by 30% through database query optimization
+  and Redis caching strategies.
+- Conduct code reviews and maintain coding standards using SonarQube.
+
+Junior Java Developer | Enterprise Systems Inc., Indianapolis, IN
+June 2021 - October 2022
+- Developed backend modules for an enterprise resource planning (ERP)
+  application using Spring MVC and Hibernate.
+- Wrote comprehensive unit and integration tests with JUnit and Mockito,
+  achieving 85%+ code coverage.
+- Participated in database schema design and migration using Flyway.
+- Automated deployment scripts using Python and Bash.
+- Collaborated with frontend team to design and document REST API contracts.
+
+================================================================================
+
+EDUCATION
+----------
+Bachelor of Science in Computer Science
+Purdue University, West Lafayette, IN
+Graduated: May 2021 | GPA: 3.6/4.0
+
+================================================================================
+
+CERTIFICATIONS
+---------------
+- Oracle Certified Professional: Java SE 17 Developer (2023)
+- AWS Certified Cloud Practitioner (2022)
+
+================================================================================
+
+ACTIVITIES
+-----------
+- Mentor at Code for Chicago (community coding workshops)
+- Member of the National Society of Black Engineers (NSBE)
+- Regular participant in LeetCode and HackerRank challenges
+
+================================================================================

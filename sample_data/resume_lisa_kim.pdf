@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792]
+   /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+
+4 0 obj
+<< /Length 1800 >>
+stream
+BT
+/F1 16 Tf
+200 750 Td
+(RESUME - LISA KIM) Tj
+/F1 10 Tf
+40 720 Td
+(CONTACT INFORMATION) Tj
+40 706 Td
+(Name: Lisa Kim) Tj
+40 692 Td
+(Email: lisa.kim@email.com) Tj
+40 678 Td
+(Phone: \(555\) 901-2345) Tj
+40 664 Td
+(Location: Los Angeles, CA) Tj
+40 640 Td
+(PROFESSIONAL SUMMARY) Tj
+40 626 Td
+(Mobile Developer with 4 years of experience building native and) Tj
+40 612 Td
+(cross-platform mobile applications. Proficient in Swift, Kotlin,) Tj
+40 598 Td
+(and React Native. Delivered apps with 1M+ downloads on both) Tj
+40 584 Td
+(App Store and Google Play.) Tj
+40 560 Td
+(TECHNICAL SKILLS) Tj
+40 546 Td
+(Mobile: Swift, SwiftUI, Kotlin, Jetpack Compose, React Native) Tj
+40 532 Td
+(Languages: JavaScript, TypeScript, Python, Dart) Tj
+40 518 Td
+(Backend: Node.js, Firebase, GraphQL, REST APIs) Tj
+40 504 Td
+(Databases: SQLite, Realm, Core Data, Firestore) Tj
+40 490 Td
+(Tools: Xcode, Android Studio, Fastlane, CocoaPods, Gradle) Tj
+40 476 Td
+(CI/CD: GitHub Actions, Bitrise, App Center) Tj
+40 452 Td
+(PROFESSIONAL EXPERIENCE) Tj
+40 438 Td
+(Mobile Developer | AppWorks Studio, Los Angeles, CA) Tj
+40 424 Td
+(July 2022 - Present) Tj
+40 410 Td
+(- Lead iOS development for a fitness tracking app with 500K+ users) Tj
+40 396 Td
+(- Implemented real-time workout tracking with HealthKit integration) Tj
+40 382 Td
+(- Built cross-platform features using React Native) Tj
+40 368 Td
+(- Reduced app crash rate from 2.1% to 0.3%) Tj
+40 344 Td
+(Junior Mobile Developer | StartApp Innovations, San Diego, CA) Tj
+40 330 Td
+(January 2021 - June 2022) Tj
+40 316 Td
+(- Developed Android features using Kotlin and Jetpack Compose) Tj
+40 302 Td
+(- Built reusable UI component library shared across 3 apps) Tj
+40 278 Td
+(EDUCATION) Tj
+40 264 Td
+(Bachelor of Science in Computer Science) Tj
+40 250 Td
+(UCLA, Los Angeles, CA - Graduated: June 2020) Tj
+40 226 Td
+(PROJECTS) Tj
+40 212 Td
+(- MealPlanner: iOS app for weekly meal planning \(10K+ downloads\)) Tj
+40 198 Td
+(- CityGuide: React Native travel companion app with offline maps) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000266 00000 n 
+0000002118 00000 n 
+
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2185
+%%EOF
